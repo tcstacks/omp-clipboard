@@ -1,0 +1,33 @@
+{
+  "name": "omp-clipboard",
+  "version": "1.0.0",
+  "description": "OMP plugin that lets agents copy exact text to the user's system clipboard.",
+  "type": "module",
+  "homepage": "https://github.com/tcstacks/omp-clipboard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tcstacks/omp-clipboard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tcstacks/omp-clipboard/issues"
+  },
+  "license": "MIT",
+  "omp": {
+    "tools": "./index.ts"
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "clipboard",
+    "agent-tool"
+  ],
+  "devDependencies": {
+    "@types/bun": "^1.3.14"
+  },
+  "peerDependencies": {
+    "@oh-my-pi/pi-coding-agent": ">=16.3.0"
+  }
+}
